@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key>
+	<string>macvol</string>
+	<key>CFBundleDisplayName</key>
+	<string>macvol</string>
+	<key>CFBundleExecutable</key>
+	<string>macvol</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.jaeminhong.macvol</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.4</string>
+	<!-- 메뉴바 전용 앱: Dock/앱 전환기에 나타나지 않는다 -->
+	<key>LSUIElement</key>
+	<true/>
+	<!-- Process Tap의 TCC 권한 키. 실제로 어떤 키가 요구되는지는 미검증 (CLAUDE.md 3.4) -->
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>앱별 볼륨을 조절하려면 각 앱의 오디오에 접근해야 합니다.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>앱별 볼륨을 조절하려면 각 앱의 오디오에 접근해야 합니다.</string>
+</dict>
+</plist>
